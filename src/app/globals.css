@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --bg-base: #070b12;
+  --bg-surface: #0d131f;
+  --bg-elevated: #131c2e;
+  --border-subtle: #1c2638;
+  --accent-gold: #e5b84b;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg-base);
+  color: #f1f5f9;
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
